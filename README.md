@@ -1,6 +1,6 @@
 # 厦门高崎 T4 航站楼复原
 
-[在线三维模型](https://duter646.github.io/xiamen-gaoqi-t4-model/) · [出发大厅叠图](https://duter646.github.io/xiamen-gaoqi-t4-model/compare.html) · [到达层与候机廊叠图](https://duter646.github.io/xiamen-gaoqi-t4-model/arrival-finger-compare.html)
+[在线三维模型](https://specode646.github.io/xiamen-gaoqi-t4-model/) · [出发大厅叠图](https://specode646.github.io/xiamen-gaoqi-t4-model/compare.html) · [到达层与候机廊叠图](https://specode646.github.io/xiamen-gaoqi-t4-model/arrival-finger-compare.html)
 
 ![整体视图](tests/overall.png)
 
